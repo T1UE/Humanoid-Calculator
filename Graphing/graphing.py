@@ -6,9 +6,9 @@ import os
 def parser():
     pass
 
-def CLI_VIEW(expression):
+def CLI_VIEW():
     x = np.linspace(0, 5, 1000)
-    y = expression
+    y = x**2 + 3*x + 2
     pltxt.plot(x, y)
     pltxt.show()
 
@@ -33,4 +33,5 @@ def GUI_VIEW():
 
 
 
-GUI_VIEW()
+# GUI_VIEW()
+CLI_VIEW()

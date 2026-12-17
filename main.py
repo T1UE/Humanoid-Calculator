@@ -1,57 +1,20 @@
-from colorama import Fore
-import time
-import ctypes
-import references
-from Basic.basic_parse import Codex
-from Basic.basic_parse import Parser
+from rich import print
+from Basic.basic import Basic_Engine
 
 
-#colours
-RED = Fore.RED
-BLUE = Fore.BLUE
-YELLOW = Fore.YELLOW
-CYAN = Fore.CYAN
-L_GREEN = Fore.LIGHTGREEN_EX
-GREEN = Fore.GREEN
-WHITE = Fore.WHITE
+class Humanoid_Calculator():
+    def __init__(self):
+        print("welcome to humanoid calculator")
+    def Basic(self):
+        self.expression = input("Calculate : ")
+        Basic_Engine(self.expression)
+    def Matrix(self):
+        pass
+    def Graphing(self):
+        pass
 
-#functions
-functions = ["Basic Calculations","Matrix Calculations","Advanced Algebra","Calculus","Statistics and Probability","Vector Mathematics","Graphing Engine","Number Theory","Complex Mathematics","Linear Algebra - SUPER Advanced","Geometry","Differential Equations"]
+run = Humanoid_Calculator()
 
-def style():
-    print(f"{YELLOW}CHOOSE THE FUNCTION IN WHICH YOU WANT TO OPERATE ON!")
-    for i in range(len(functions)):
-        str_fn = functions[i]
-        num = f"{CYAN}[{i+1}]"
-        print(num, end=" ")
-        for j in range(len(str_fn)):
-            if(i%2 == 0):
-                print(f"{GREEN}", end="")
-            else:
-                print(f"{L_GREEN}", end="")
-            print(str_fn[j], end="", flush=True)
-            time.sleep(0.03)
-        print(f"{WHITE}")
-  
-def Basic_Calculations():
-    print(references.basic_calculations)
-    print("Calculate --> ", end="")
-    calc = str(input())
-    expression = calc.translate(Codex)
-    result = Parser(calc, expression)
-    print(result)
-
-    
-    print(f"{WHITE}")
-# Basic_Calculations()
-def Graphing_Engine():
-    pass
+run.Basic()
 
 
-def main():
-     style()
-     choice = int(input())
-     if choice == 1:
-         Basic_Calculations()
-if __name__ == "__main__":
-     main()
