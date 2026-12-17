@@ -1,5 +1,7 @@
 from rich import print
 from Basic.basic import Basic_Engine
+from Matrix.matrix import Matrix_Engine
+import subprocess
 
 
 class Humanoid_Calculator():
@@ -9,7 +11,10 @@ class Humanoid_Calculator():
         self.expression = input("Calculate : ")
         Basic_Engine(self.expression)
     def Matrix(self):
-        pass
+        self.rows = int(input("Rows : "))
+        self.columns = int(input("Columns : "))
+        Matrix_Engine(self.rows, self.columns)
+
     def Graphing(self):
         pass
 

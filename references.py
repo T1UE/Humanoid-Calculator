@@ -13,3 +13,10 @@ divide(/)
 Press enter to execute your result!
 --------------------------------------------
 """)
+
+matrix_options = (
+"""
+[0] Determinant value
+
+"""
+)
